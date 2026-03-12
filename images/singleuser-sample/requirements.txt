@@ -277,7 +277,7 @@ tinycss2==1.2.1
     # via nbconvert
 tomli==2.0.1
     # via jupyterlab
-tornado==6.2
+tornado==6.5.5
     # via
     #   ipykernel
     #   jupyter-client
