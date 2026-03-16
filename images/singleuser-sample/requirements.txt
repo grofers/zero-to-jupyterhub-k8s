@@ -41,7 +41,7 @@ charset-normalizer==2.1.1
     # via requests
 comm==0.1.2
     # via ipykernel
-cryptography==38.0.4
+cryptography==46.0.0
     # via pyopenssl
 debugpy==1.6.4
     # via ipykernel
@@ -221,7 +221,7 @@ pygments==2.13.0
     # via
     #   ipython
     #   nbconvert
-pyopenssl==22.1.0
+pyopenssl==26.0.0
     # via certipy
 pyrsistent==0.19.2
     # via jsonschema
@@ -305,6 +305,8 @@ traitlets==5.7.0
     #   nbconvert
     #   nbformat
     #   notebook
+typing-extensions==4.15.0
+    # via pyopenssl
 urllib3==1.26.13
     # via requests
 wcwidth==0.2.5
