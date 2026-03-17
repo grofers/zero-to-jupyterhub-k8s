@@ -122,7 +122,7 @@ prometheus-client==0.15.0
     # via jupyterhub
 psycopg2-binary==2.9.5
     # via -r requirements.in
-pyasn1==0.4.8
+pyasn1==0.6.3
     # via ldap3
 pycparser==2.21
     # via cffi
