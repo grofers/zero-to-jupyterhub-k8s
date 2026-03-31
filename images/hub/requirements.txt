@@ -34,7 +34,7 @@ charset-normalizer==2.1.1
     # via
     #   aiohttp
     #   requests
-cryptography==38.0.4
+cryptography==46.0.0
     # via pyopenssl
 escapism==1.0.1
     # via
@@ -134,7 +134,7 @@ pyjwt==2.6.0
     #   mwoauth
 pymysql==1.0.2
     # via -r requirements.in
-pyopenssl==22.1.0
+pyopenssl==26.0.0
     # via certipy
 pyrsistent==0.19.2
     # via jsonschema
@@ -190,6 +190,8 @@ traitlets==5.7.0
     #   jupyter-telemetry
     #   jupyterhub
     #   jupyterhub-ldapauthenticator
+typing-extensions==4.15.0
+    # via pyopenssl
 urllib3==1.26.13
     # via
     #   jupyterhub-kubespawner
