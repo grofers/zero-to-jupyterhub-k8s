@@ -104,7 +104,7 @@ mwoauth==0.3.8
     # via -r requirements.in
 nullauthenticator==1.0.0
     # via -r requirements.in
-oauthenticator==15.1.0
+oauthenticator==17.4.0
     # via -r requirements.in
 oauthlib==3.2.2
     # via
@@ -132,6 +132,7 @@ pyjwt==2.6.0
     # via
     #   -r requirements.in
     #   mwoauth
+    #   oauthenticator
 pymysql==1.0.2
     # via -r requirements.in
 pyopenssl==22.1.0
@@ -185,11 +186,13 @@ tornado==6.2
     #   jupyterhub
     #   jupyterhub-idle-culler
     #   jupyterhub-ldapauthenticator
+    #   oauthenticator
 traitlets==5.7.0
     # via
     #   jupyter-telemetry
     #   jupyterhub
     #   jupyterhub-ldapauthenticator
+    #   oauthenticator
 urllib3==1.26.13
     # via
     #   jupyterhub-kubespawner
